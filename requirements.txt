@@ -1,0 +1,9 @@
+openai
+anthropic
+sentence-transformers
+gradio
+python-dotenv
+numpy
+scikit-learn
+pdfplumber
+openpyxl

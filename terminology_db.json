@@ -1,0 +1,46 @@
+[
+  {
+    "term_id": "2aced4ac51bf",
+    "source_cn": "检测试剂",
+    "target_en": "Detection Kit",
+    "term_type": "器械名称",
+    "context": "Line 1: 检测试剂盒...",
+    "source_doc": "",
+    "confidence": 0.7,
+    "verified": false,
+    "regulatory_ref": ""
+  },
+  {
+    "term_id": "c1a88c8193b2",
+    "source_cn": "℃",
+    "target_en": "Storage conditions",
+    "term_type": "计量单位",
+    "context": "Line 2: 储存条件：2-8℃...",
+    "source_doc": "",
+    "confidence": 0.8,
+    "verified": false,
+    "regulatory_ref": ""
+  },
+  {
+    "term_id": "0154b72483f7",
+    "source_cn": "2-8℃",
+    "target_en": "Storage conditions",
+    "term_type": "储存条件",
+    "context": "Line 2: 储存条件：2-8℃...",
+    "source_doc": "",
+    "confidence": 0.7,
+    "verified": false,
+    "regulatory_ref": ""
+  },
+  {
+    "term_id": "7a680966ac26",
+    "source_cn": "【警告】",
+    "target_en": "For in vitro diagnostic use only",
+    "term_type": "警告标识",
+    "context": "Line 3: 【警告】仅供体外诊断使用...",
+    "source_doc": "",
+    "confidence": 0.85,
+    "verified": false,
+    "regulatory_ref": ""
+  }
+]
